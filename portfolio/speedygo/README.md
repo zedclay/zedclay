@@ -38,6 +38,23 @@ A connected customer, merchant, driver and administrative experience for food de
 
 <!-- interface-gallery:end -->
 
+
+## Admin web interface gallery
+
+Original UI/UX design previews, using fictional operational data.
+
+### Operations overview
+
+![Operations overview](https://raw.githubusercontent.com/zedclay/speedygo_admin_web/3ab3993d567f143f4d90749f588b32450ec10df1/docs/portfolio/dashboard.jpg)
+
+### Order management
+
+![Order management](https://raw.githubusercontent.com/zedclay/speedygo_admin_web/3ab3993d567f143f4d90749f588b32450ec10df1/docs/portfolio/orders.jpg)
+
+### Reporting dashboard
+
+![Reporting dashboard](https://raw.githubusercontent.com/zedclay/speedygo_admin_web/3ab3993d567f143f4d90749f588b32450ec10df1/docs/portfolio/reports.jpg)
+
 ## Project repositories
 
 [Operations dashboard](https://github.com/zedclay/speedygo_admin_web) · [Merchant application](https://github.com/zedclay/speedygo_merchant_app) · [Driver application](https://github.com/zedclay/speedygo_driver_app) · [Customer application](https://github.com/zedclay/speedygo_customer_app) · [Backend services](https://github.com/zedclay/speedygo_backend) · [UI/UX review portal](https://github.com/zedclay/speedygo-ui-review)
